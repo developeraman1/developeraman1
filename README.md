@@ -35,7 +35,7 @@ I'm a **full-stack developer** from **Lucknow, India**, specializing in building
 
 ### 🧰 [AiToolSuite](https://aitoolsuite.vercel.app)
 **18+ AI Tools Suite for Content Creation**
-- 👥 **1,000+ monthly active users**
+- 👥 **1,000+ monthly  users**
 - ⚡ Fast indexing and high user retention
 - 🔧 Scalable architecture for multiple AI tools
 - **Tech**: Next.js, Claude/Gemini APIs, Analytics
@@ -151,7 +151,7 @@ I combine full-stack development with built-in SEO and AI integration—faster a
 ## 📚 Recent Achievements
 
 - 🏆 **ResumeUnlocked**: Achieved #1 Google ranking organically
-- 📈 **AiToolSuite**: Scaled to 1,000+ monthly users with fast indexing
+- 📈 **AiToolSuite**: Scaled to 1,000+ users with fast indexing
 - 🔐 **TrustScanAI**: Built production blockchain application
 - 💡 **40%+ CPM improvement** through ethical monetization strategies
 - 🚀 **Perfect Lighthouse scores** across multiple web applications
