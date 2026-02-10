@@ -21,7 +21,7 @@ A modern SaaS resume builder platform that helps professionals create ATS-optimi
 - **Tech Stack**: Next.js, TypeScript, Supabase, AI APIs
 - **Features**: Real-time preview, AI content suggestions, multiple templates, PDF export
 
-### PositiveTools
+### AiToolSuite
 A suite of productivity and automation tools for developers and entrepreneurs.
 - **Tech Stack**: Next.js, Node.js, Google APIs
 - **Focus**: Automation, data processing, workflow optimization
